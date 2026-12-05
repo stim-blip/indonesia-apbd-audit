@@ -18,7 +18,9 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-      - name: Run reproducible 8-province APBD audit
+      - name: Run reproducible 38-province APBD & YoY audits
         run: |
           python run_audit.py
+          python run_yoy_audit.py
           test -s RESULTS_2024.md
+          test -s RESULTS_YOY_2023_2024.md

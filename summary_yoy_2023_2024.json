@@ -1,0 +1,391 @@
+{
+  "provinces_compared": 38,
+  "total_spend_2023_idr_trillion": 1193.23,
+  "total_spend_2024_idr_trillion": 1365.1,
+  "median_personnel_yoy_pct": 23.38,
+  "median_capital_yoy_pct": -3.86,
+  "provinces_capital_spend_declined": 23,
+  "provinces_personnel_up_capital_down": 23,
+  "provinces": [
+    {
+      "code": "01",
+      "name": "Aceh",
+      "spend_2023_t": 36.24,
+      "spend_2024_t": 40.72,
+      "spend_yoy_pct": 12.38,
+      "pad_yoy_pct": 15.76,
+      "pegawai_yoy_pct": 23.32,
+      "modal_yoy_pct": -2.34
+    },
+    {
+      "code": "02",
+      "name": "Sumatera Utara",
+      "spend_2023_t": 57.21,
+      "spend_2024_t": 62.73,
+      "spend_yoy_pct": 9.65,
+      "pad_yoy_pct": 13.57,
+      "pegawai_yoy_pct": 20.0,
+      "modal_yoy_pct": -11.22
+    },
+    {
+      "code": "03",
+      "name": "Sumatera Barat",
+      "spend_2023_t": 24.72,
+      "spend_2024_t": 28.0,
+      "spend_yoy_pct": 13.25,
+      "pad_yoy_pct": 12.48,
+      "pegawai_yoy_pct": 26.79,
+      "modal_yoy_pct": -18.5
+    },
+    {
+      "code": "04",
+      "name": "Riau",
+      "spend_2023_t": 34.69,
+      "spend_2024_t": 36.3,
+      "spend_yoy_pct": 4.66,
+      "pad_yoy_pct": 5.18,
+      "pegawai_yoy_pct": 24.46,
+      "modal_yoy_pct": -7.65
+    },
+    {
+      "code": "05",
+      "name": "Jambi",
+      "spend_2023_t": 18.5,
+      "spend_2024_t": 20.37,
+      "spend_yoy_pct": 10.1,
+      "pad_yoy_pct": 9.16,
+      "pegawai_yoy_pct": 23.81,
+      "modal_yoy_pct": 1.93
+    },
+    {
+      "code": "06",
+      "name": "Sumatera Selatan",
+      "spend_2023_t": 41.23,
+      "spend_2024_t": 49.36,
+      "spend_yoy_pct": 19.72,
+      "pad_yoy_pct": 14.15,
+      "pegawai_yoy_pct": 26.09,
+      "modal_yoy_pct": 9.8
+    },
+    {
+      "code": "07",
+      "name": "Bengkulu",
+      "spend_2023_t": 11.72,
+      "spend_2024_t": 13.36,
+      "spend_yoy_pct": 14.06,
+      "pad_yoy_pct": 16.77,
+      "pegawai_yoy_pct": 22.45,
+      "modal_yoy_pct": -2.1
+    },
+    {
+      "code": "08",
+      "name": "Lampung",
+      "spend_2023_t": 26.65,
+      "spend_2024_t": 30.62,
+      "spend_yoy_pct": 14.89,
+      "pad_yoy_pct": 15.86,
+      "pegawai_yoy_pct": 16.3,
+      "modal_yoy_pct": 4.03
+    },
+    {
+      "code": "09",
+      "name": "DKI Jakarta",
+      "spend_2023_t": 61.34,
+      "spend_2024_t": 70.01,
+      "spend_yoy_pct": 14.14,
+      "pad_yoy_pct": 14.51,
+      "pegawai_yoy_pct": 16.09,
+      "modal_yoy_pct": 25.79
+    },
+    {
+      "code": "10",
+      "name": "Jawa Barat",
+      "spend_2023_t": 127.81,
+      "spend_2024_t": 143.62,
+      "spend_yoy_pct": 12.36,
+      "pad_yoy_pct": 14.94,
+      "pegawai_yoy_pct": 19.99,
+      "modal_yoy_pct": 3.01
+    },
+    {
+      "code": "11",
+      "name": "Jawa Tengah",
+      "spend_2023_t": 102.23,
+      "spend_2024_t": 116.04,
+      "spend_yoy_pct": 13.51,
+      "pad_yoy_pct": 19.38,
+      "pegawai_yoy_pct": 21.39,
+      "modal_yoy_pct": -3.52
+    },
+    {
+      "code": "12",
+      "name": "DI Yogyakarta",
+      "spend_2023_t": 15.78,
+      "spend_2024_t": 17.55,
+      "spend_yoy_pct": 11.17,
+      "pad_yoy_pct": 14.49,
+      "pegawai_yoy_pct": 18.61,
+      "modal_yoy_pct": -1.58
+    },
+    {
+      "code": "13",
+      "name": "Jawa Timur",
+      "spend_2023_t": 127.63,
+      "spend_2024_t": 142.47,
+      "spend_yoy_pct": 11.62,
+      "pad_yoy_pct": 17.43,
+      "pegawai_yoy_pct": 21.12,
+      "modal_yoy_pct": -5.63
+    },
+    {
+      "code": "14",
+      "name": "Kalimantan Barat",
+      "spend_2023_t": 25.9,
+      "spend_2024_t": 28.54,
+      "spend_yoy_pct": 10.16,
+      "pad_yoy_pct": 13.07,
+      "pegawai_yoy_pct": 22.79,
+      "modal_yoy_pct": -5.93
+    },
+    {
+      "code": "15",
+      "name": "Kalimantan Tengah",
+      "spend_2023_t": 24.93,
+      "spend_2024_t": 32.92,
+      "spend_yoy_pct": 32.09,
+      "pad_yoy_pct": 18.39,
+      "pegawai_yoy_pct": 25.91,
+      "modal_yoy_pct": 48.46
+    },
+    {
+      "code": "16",
+      "name": "Kalimantan Selatan",
+      "spend_2023_t": 33.09,
+      "spend_2024_t": 44.68,
+      "spend_yoy_pct": 35.03,
+      "pad_yoy_pct": 23.32,
+      "pegawai_yoy_pct": 25.17,
+      "modal_yoy_pct": 54.15
+    },
+    {
+      "code": "17",
+      "name": "Kalimantan Timur",
+      "spend_2023_t": 61.21,
+      "spend_2024_t": 78.0,
+      "spend_yoy_pct": 27.44,
+      "pad_yoy_pct": 19.73,
+      "pegawai_yoy_pct": 31.48,
+      "modal_yoy_pct": 40.87
+    },
+    {
+      "code": "18",
+      "name": "Sulawesi Utara",
+      "spend_2023_t": 15.21,
+      "spend_2024_t": 16.96,
+      "spend_yoy_pct": 11.49,
+      "pad_yoy_pct": 11.71,
+      "pegawai_yoy_pct": 20.26,
+      "modal_yoy_pct": -17.79
+    },
+    {
+      "code": "19",
+      "name": "Sulawesi Tengah",
+      "spend_2023_t": 21.32,
+      "spend_2024_t": 26.24,
+      "spend_yoy_pct": 23.11,
+      "pad_yoy_pct": 38.29,
+      "pegawai_yoy_pct": 27.01,
+      "modal_yoy_pct": 21.89
+    },
+    {
+      "code": "20",
+      "name": "Sulawesi Selatan",
+      "spend_2023_t": 41.25,
+      "spend_2024_t": 45.82,
+      "spend_yoy_pct": 11.07,
+      "pad_yoy_pct": 14.08,
+      "pegawai_yoy_pct": 23.89,
+      "modal_yoy_pct": -5.29
+    },
+    {
+      "code": "21",
+      "name": "Sulawesi Tenggara",
+      "spend_2023_t": 22.42,
+      "spend_2024_t": 24.48,
+      "spend_yoy_pct": 9.2,
+      "pad_yoy_pct": 18.18,
+      "pegawai_yoy_pct": 30.63,
+      "modal_yoy_pct": -12.05
+    },
+    {
+      "code": "22",
+      "name": "Bali",
+      "spend_2023_t": 26.0,
+      "spend_2024_t": 32.15,
+      "spend_yoy_pct": 23.62,
+      "pad_yoy_pct": 28.62,
+      "pegawai_yoy_pct": 28.1,
+      "modal_yoy_pct": 25.23
+    },
+    {
+      "code": "23",
+      "name": "Nusa Tenggara Barat",
+      "spend_2023_t": 20.88,
+      "spend_2024_t": 25.51,
+      "spend_yoy_pct": 22.16,
+      "pad_yoy_pct": 40.51,
+      "pegawai_yoy_pct": 30.92,
+      "modal_yoy_pct": 4.62
+    },
+    {
+      "code": "24",
+      "name": "Nusa Tenggara Timur",
+      "spend_2023_t": 25.23,
+      "spend_2024_t": 28.66,
+      "spend_yoy_pct": 13.59,
+      "pad_yoy_pct": 5.87,
+      "pegawai_yoy_pct": 26.34,
+      "modal_yoy_pct": -16.64
+    },
+    {
+      "code": "25",
+      "name": "Maluku",
+      "spend_2023_t": 12.22,
+      "spend_2024_t": 13.79,
+      "spend_yoy_pct": 12.8,
+      "pad_yoy_pct": 3.83,
+      "pegawai_yoy_pct": 26.96,
+      "modal_yoy_pct": -18.23
+    },
+    {
+      "code": "26",
+      "name": "Papua",
+      "spend_2023_t": 14.94,
+      "spend_2024_t": 14.47,
+      "spend_yoy_pct": -3.11,
+      "pad_yoy_pct": -1.13,
+      "pegawai_yoy_pct": 9.05,
+      "modal_yoy_pct": -10.08
+    },
+    {
+      "code": "27",
+      "name": "Maluku Utara",
+      "spend_2023_t": 13.04,
+      "spend_2024_t": 16.03,
+      "spend_yoy_pct": 22.95,
+      "pad_yoy_pct": 40.52,
+      "pegawai_yoy_pct": 27.28,
+      "modal_yoy_pct": 11.84
+    },
+    {
+      "code": "28",
+      "name": "Banten",
+      "spend_2023_t": 38.22,
+      "spend_2024_t": 43.14,
+      "spend_yoy_pct": 12.85,
+      "pad_yoy_pct": 17.48,
+      "pegawai_yoy_pct": 20.43,
+      "modal_yoy_pct": -4.19
+    },
+    {
+      "code": "29",
+      "name": "Bangka Belitung",
+      "spend_2023_t": 10.25,
+      "spend_2024_t": 9.69,
+      "spend_yoy_pct": -5.49,
+      "pad_yoy_pct": 3.24,
+      "pegawai_yoy_pct": 21.53,
+      "modal_yoy_pct": -43.21
+    },
+    {
+      "code": "30",
+      "name": "Gorontalo",
+      "spend_2023_t": 7.29,
+      "spend_2024_t": 7.95,
+      "spend_yoy_pct": 8.95,
+      "pad_yoy_pct": 7.75,
+      "pegawai_yoy_pct": 23.44,
+      "modal_yoy_pct": -19.27
+    },
+    {
+      "code": "31",
+      "name": "Kepulauan Riau",
+      "spend_2023_t": 13.01,
+      "spend_2024_t": 14.37,
+      "spend_yoy_pct": 10.47,
+      "pad_yoy_pct": 21.2,
+      "pegawai_yoy_pct": 28.03,
+      "modal_yoy_pct": -10.16
+    },
+    {
+      "code": "32",
+      "name": "Papua Barat",
+      "spend_2023_t": 14.93,
+      "spend_2024_t": 15.35,
+      "spend_yoy_pct": 2.86,
+      "pad_yoy_pct": -7.3,
+      "pegawai_yoy_pct": 15.83,
+      "modal_yoy_pct": -15.76
+    },
+    {
+      "code": "33",
+      "name": "Sulawesi Barat",
+      "spend_2023_t": 7.36,
+      "spend_2024_t": 8.04,
+      "spend_yoy_pct": 9.28,
+      "pad_yoy_pct": 17.59,
+      "pegawai_yoy_pct": 27.74,
+      "modal_yoy_pct": -26.48
+    },
+    {
+      "code": "34",
+      "name": "Kalimantan Utara",
+      "spend_2023_t": 10.35,
+      "spend_2024_t": 13.19,
+      "spend_yoy_pct": 27.43,
+      "pad_yoy_pct": 13.25,
+      "pegawai_yoy_pct": 27.28,
+      "modal_yoy_pct": 34.3
+    },
+    {
+      "code": "35",
+      "name": "Papua Selatan",
+      "spend_2023_t": 7.82,
+      "spend_2024_t": 8.99,
+      "spend_yoy_pct": 15.02,
+      "pad_yoy_pct": 4.32,
+      "pegawai_yoy_pct": 22.53,
+      "modal_yoy_pct": 0.33
+    },
+    {
+      "code": "36",
+      "name": "Papua Tengah",
+      "spend_2023_t": 17.24,
+      "spend_2024_t": 20.77,
+      "spend_yoy_pct": 20.46,
+      "pad_yoy_pct": 19.15,
+      "pegawai_yoy_pct": 22.66,
+      "modal_yoy_pct": 10.22
+    },
+    {
+      "code": "37",
+      "name": "Papua Pegunungan",
+      "spend_2023_t": 13.35,
+      "spend_2024_t": 14.75,
+      "spend_yoy_pct": 10.5,
+      "pad_yoy_pct": 31.01,
+      "pegawai_yoy_pct": 12.77,
+      "modal_yoy_pct": -12.68
+    },
+    {
+      "code": "38",
+      "name": "Papua Barat Daya",
+      "spend_2023_t": 10.02,
+      "spend_2024_t": 9.46,
+      "spend_yoy_pct": -5.57,
+      "pad_yoy_pct": 62.71,
+      "pegawai_yoy_pct": 21.67,
+      "modal_yoy_pct": -21.89
+    }
+  ]
+}

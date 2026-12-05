@@ -13,9 +13,16 @@ Reproducible nationwide empirical audit of **IDR 1,365.10 Trillion** (~$85B USD)
 - **Total Realized Regional Spending:** **`IDR 1,365.10 Trillion`**
 - **Median Fiscal Independence (`PAD / Pendapatan Daerah`):** **`18.3%`** (heavy reliance on central transfers outside economic hubs)
 - **Median Personnel Spend (`Belanja Pegawai`):** **`34.9%`** vs **Median Capital Spend (`Belanja Modal`):** **`14.9%`**
-- **Structural Imbalance:** **`32 / 38` provinces (84.2%)** spent more on routine civil-service personnel than on productive capital infrastructure.
+- **Structural Imbalance (FY 2024):** **`32 / 38` provinces (84.2%)** spent more on routine civil-service personnel than on productive capital infrastructure.
 
-See [RESULTS_2024.md](RESULTS_2024.md) for the complete 38-province table and [summary_2024.json](summary_2024.json) for machine-readable output.
+## Multi-Year Shift (2023 → 2024, All 38 Provinces)
+
+- **Total Realized Spend:** `IDR 1,193.23 Trillion` (2023) → **`IDR 1,365.10 Trillion`** (2024)
+- **Median Personnel Spend Growth (`Belanja Pegawai` YoY):** **`+23.4%`**
+- **Median Capital Spend Growth (`Belanja Modal` YoY):** **`-3.9%`**
+- **Crowding-Out Signal:** **`23 / 38` provinces (60.5%)** expanded civil-service personnel spending while shrinking capital infrastructure investment.
+
+See [RESULTS_2024.md](RESULTS_2024.md), [RESULTS_YOY_2023_2024.md](RESULTS_YOY_2023_2024.md), and the JSON summaries ([summary_2024.json](summary_2024.json), [summary_yoy_2023_2024.json](summary_yoy_2023_2024.json)).
 
 ---
 
@@ -24,6 +31,7 @@ See [RESULTS_2024.md](RESULTS_2024.md) for the complete 38-province table and [s
 ```bash
 pip install -r requirements.txt
 python run_audit.py
+python run_yoy_audit.py
 ```
 
 ## Data Provenance
