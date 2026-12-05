@@ -1,0 +1,230 @@
+[
+  {
+    "code": "01",
+    "name": "Aceh",
+    "file": "apbd_2024_01_aceh.xls",
+    "lines": 33
+  },
+  {
+    "code": "02",
+    "name": "Sumatera Utara",
+    "file": "apbd_2024_02_sumut.xls",
+    "lines": 32
+  },
+  {
+    "code": "03",
+    "name": "Sumatera Barat",
+    "file": "apbd_2024_03_sumatera_barat.xls",
+    "lines": 33
+  },
+  {
+    "code": "04",
+    "name": "Riau",
+    "file": "apbd_2024_04_riau.xls",
+    "lines": 31
+  },
+  {
+    "code": "05",
+    "name": "Jambi",
+    "file": "apbd_2024_05_jambi.xls",
+    "lines": 30
+  },
+  {
+    "code": "06",
+    "name": "Sumatera Selatan",
+    "file": "apbd_2024_06_sumatera_selatan.xls",
+    "lines": 32
+  },
+  {
+    "code": "07",
+    "name": "Bengkulu",
+    "file": "apbd_2024_07_bengkulu.xls",
+    "lines": 29
+  },
+  {
+    "code": "08",
+    "name": "Lampung",
+    "file": "apbd_2024_08_lampung.xls",
+    "lines": 32
+  },
+  {
+    "code": "09",
+    "name": "DKI Jakarta",
+    "file": "apbd_2024_09_dki_jakarta.xls",
+    "lines": 29
+  },
+  {
+    "code": "10",
+    "name": "Jawa Barat",
+    "file": "apbd_2024_10_jawa_barat.xls",
+    "lines": 37
+  },
+  {
+    "code": "11",
+    "name": "Jawa Tengah",
+    "file": "apbd_2024_11_jawa_tengah.xls",
+    "lines": 37
+  },
+  {
+    "code": "12",
+    "name": "DI Yogyakarta",
+    "file": "apbd_2024_12_di_yogyakarta.xls",
+    "lines": 31
+  },
+  {
+    "code": "13",
+    "name": "Jawa Timur",
+    "file": "apbd_2024_13_jawa_timur.xls",
+    "lines": 36
+  },
+  {
+    "code": "14",
+    "name": "Kalimantan Barat",
+    "file": "apbd_2024_14_kalimantan_barat.xls",
+    "lines": 33
+  },
+  {
+    "code": "15",
+    "name": "Kalimantan Tengah",
+    "file": "apbd_2024_15_kalimantan_tengah.xls",
+    "lines": 32
+  },
+  {
+    "code": "16",
+    "name": "Kalimantan Selatan",
+    "file": "apbd_2024_16_kalimantan_selatan.xls",
+    "lines": 34
+  },
+  {
+    "code": "17",
+    "name": "Kalimantan Timur",
+    "file": "apbd_2024_17_kalimantan_timur.xls",
+    "lines": 31
+  },
+  {
+    "code": "18",
+    "name": "Sulawesi Utara",
+    "file": "apbd_2024_18_sulawesi_utara.xls",
+    "lines": 34
+  },
+  {
+    "code": "19",
+    "name": "Sulawesi Tengah",
+    "file": "apbd_2024_19_sulawesi_tengah.xls",
+    "lines": 34
+  },
+  {
+    "code": "20",
+    "name": "Sulawesi Selatan",
+    "file": "apbd_2024_20_sulawesi_selatan.xls",
+    "lines": 34
+  },
+  {
+    "code": "21",
+    "name": "Sulawesi Tenggara",
+    "file": "apbd_2024_21_sulawesi_tenggara.xls",
+    "lines": 31
+  },
+  {
+    "code": "22",
+    "name": "Bali",
+    "file": "apbd_2024_22_bali.xls",
+    "lines": 34
+  },
+  {
+    "code": "23",
+    "name": "Nusa Tenggara Barat",
+    "file": "apbd_2024_23_nusa_tenggara_barat.xls",
+    "lines": 32
+  },
+  {
+    "code": "24",
+    "name": "Nusa Tenggara Timur",
+    "file": "apbd_2024_24_nusa_tenggara_timur.xls",
+    "lines": 36
+  },
+  {
+    "code": "25",
+    "name": "Maluku",
+    "file": "apbd_2024_25_maluku.xls",
+    "lines": 32
+  },
+  {
+    "code": "26",
+    "name": "Papua",
+    "file": "apbd_2024_26_papua.xls",
+    "lines": 33
+  },
+  {
+    "code": "27",
+    "name": "Maluku Utara",
+    "file": "apbd_2024_27_maluku_utara.xls",
+    "lines": 30
+  },
+  {
+    "code": "28",
+    "name": "Banten",
+    "file": "apbd_2024_28_banten.xls",
+    "lines": 33
+  },
+  {
+    "code": "29",
+    "name": "Bangka Belitung",
+    "file": "apbd_2024_29_bangka_belitung.xls",
+    "lines": 31
+  },
+  {
+    "code": "30",
+    "name": "Gorontalo",
+    "file": "apbd_2024_30_gorontalo.xls",
+    "lines": 29
+  },
+  {
+    "code": "31",
+    "name": "Kepulauan Riau",
+    "file": "apbd_2024_31_kepulauan_riau.xls",
+    "lines": 32
+  },
+  {
+    "code": "32",
+    "name": "Papua Barat",
+    "file": "apbd_2024_32_papua_barat.xls",
+    "lines": 31
+  },
+  {
+    "code": "33",
+    "name": "Sulawesi Barat",
+    "file": "apbd_2024_33_sulawesi_barat.xls",
+    "lines": 32
+  },
+  {
+    "code": "34",
+    "name": "Kalimantan Utara",
+    "file": "apbd_2024_34_kalimantan_utara.xls",
+    "lines": 29
+  },
+  {
+    "code": "35",
+    "name": "Papua Selatan",
+    "file": "apbd_2024_35_papua_selatan.xls",
+    "lines": 32
+  },
+  {
+    "code": "36",
+    "name": "Papua Tengah",
+    "file": "apbd_2024_36_papua_tengah.xls",
+    "lines": 32
+  },
+  {
+    "code": "37",
+    "name": "Papua Pegunungan",
+    "file": "apbd_2024_37_papua_pegunungan.xls",
+    "lines": 32
+  },
+  {
+    "code": "38",
+    "name": "Papua Barat Daya",
+    "file": "apbd_2024_38_papua_barat_daya.xls",
+    "lines": 30
+  }
+]

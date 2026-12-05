@@ -1,8 +1,10 @@
-"""Reproducible comparative audit of 8 Indonesian provincial budgets (APBD 2024) using civicmetric."""
+"""Reproducible nationwide audit of all 38 Indonesian provincial budgets (APBD 2024) via civicmetric."""
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
+from statistics import median
 
 from civicmetric import (
     PolicyProgram,
@@ -13,19 +15,11 @@ from civicmetric import (
     load_djpk_apbd,
 )
 
-PROVINCES: list[tuple[str, str, str]] = [
-    ("01", "aceh", "Aceh"),
-    ("02", "sumut", "North Sumatra"),
-    ("09", "dki_jakarta", "DKI Jakarta"),
-    ("10", "jawa_barat", "West Java"),
-    ("11", "jawa_tengah", "Central Java"),
-    ("12", "di_yogyakarta", "DI Yogyakarta"),
-    ("13", "jawa_timur", "East Java"),
-    ("17", "kalimantan_timur", "East Kalimantan"),
-]
-
-DATA_DIR = Path(__file__).resolve().parent / "data"
-OUT_MD = Path(__file__).resolve().parent / "RESULTS_2024.md"
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "data"
+MANIFEST = BASE_DIR / "provinces.json"
+OUT_MD = BASE_DIR / "RESULTS_2024.md"
+OUT_JSON = BASE_DIR / "summary_2024.json"
 
 
 def _find_line(lines, account_name: str):
@@ -37,10 +31,13 @@ def _find_line(lines, account_name: str):
 
 
 def main() -> int:
+    provinces = json.loads(MANIFEST.read_text(encoding="utf-8"))
     rows_summary: list[dict] = []
 
-    for code, slug, name in PROVINCES:
-        xls_path = DATA_DIR / f"apbd_2024_{code}_{slug}.xls"
+    for p in provinces:
+        code = p["code"]
+        name = p["name"]
+        xls_path = DATA_DIR / p["file"]
         source_url = (
             f"https://djpk.kemenkeu.go.id/portal/csv_apbd?type=apbd&periode=12&tahun=2024&provinsi={code}&pemda=--"
         )
@@ -71,7 +68,6 @@ def main() -> int:
         )
         absorption_pct = belanja.realization_pct if belanja else 0.0
 
-        # Evaluate administrative budget execution under Goodhart's Law guard
         prog = PolicyProgram(
             program_id=f"APBD-{code}-2024",
             name=f"{name} APBD Expenditure Realization",
@@ -90,23 +86,58 @@ def main() -> int:
             {
                 "code": code,
                 "name": name,
-                "belanja_trillion": (belanja.budget_realized / 1e12) if belanja else 0.0,
-                "absorption_pct": absorption_pct,
-                "pad_ratio": pad_ratio,
-                "modal_share": modal_share,
-                "pegawai_share": pegawai_share,
+                "belanja_trillion": round((belanja.budget_realized / 1e12), 2) if belanja else 0.0,
+                "absorption_pct": round(absorption_pct, 2),
+                "pad_ratio": round(pad_ratio, 2),
+                "modal_share": round(modal_share, 2),
+                "pegawai_share": round(pegawai_share, 2),
                 "fiscal_score": fiscal_mod.score,
                 "composite_score": comp.composite_score,
                 "outliers": len(fiscal_mod.details.get("outliers", [])),
             }
         )
 
+    total_trillion = sum(r["belanja_trillion"] for r in rows_summary)
+    med_pad = median(r["pad_ratio"] for r in rows_summary)
+    med_modal = median(r["modal_share"] for r in rows_summary)
+    med_pegawai = median(r["pegawai_share"] for r in rows_summary)
+    pegawai_gt_modal = sum(1 for r in rows_summary if r["pegawai_share"] > r["modal_share"])
+
+    OUT_JSON.write_text(
+        json.dumps(
+            {
+                "fiscal_year": 2024,
+                "provinces_audited": len(rows_summary),
+                "total_realized_spend_idr_trillion": round(total_trillion, 2),
+                "median_pad_independence_pct": round(med_pad, 2),
+                "median_capital_spend_pct": round(med_modal, 2),
+                "median_personnel_spend_pct": round(med_pegawai, 2),
+                "provinces_personnel_exceeds_capital": pegawai_gt_modal,
+                "provinces": rows_summary,
+            },
+            indent=2,
+            ensure_ascii=False,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
     md_lines = [
-        "# Empirical Audit: 2024 Indonesian Provincial Budgets (DJPK Kemenkeu APBD)",
+        f"# Nationwide Empirical Audit: All {len(rows_summary)} Indonesian Provincial Budgets (APBD 2024)",
         "",
-        "Generated reproducibly via [`civicmetric`](https://pypi.org/project/civicmetric/) (`v0.2.0`) from official Ministry of Finance (DJPK Kemenkeu) SpreadsheetML `.xls` exports.",
+        f"Generated reproducibly via [`civicmetric`](https://pypi.org/project/civicmetric/) from official Ministry of Finance (DJPK Kemenkeu) SpreadsheetML `.xls` exports.",
         "",
-        "| Code | Province | Realized Spend (IDR Trillion) | Absorption (%) | Fiscal Independence (`PAD %`) | Capital Spend (`Modal %`) | Personnel Spend (`Pegawai %`) | Outliers | `civicmetric` Score |",
+        "## Nationwide Summary",
+        "",
+        f"- **Provinces Audited:** `{len(rows_summary)} / 38` (100% national coverage)",
+        f"- **Total Realized Regional Spending:** **`IDR {total_trillion:,.2f} Trillion`**",
+        f"- **Median Fiscal Independence (`PAD %`):** `{med_pad:.1f}%`",
+        f"- **Median Personnel Spend (`Belanja Pegawai`):** `{med_pegawai:.1f}%` vs **Median Capital Spend (`Belanja Modal`):** `{med_modal:.1f}%`",
+        f"- **Provinces Spending More on Civil-Service Salaries than Capital Infrastructure:** `{pegawai_gt_modal} / {len(rows_summary)}`",
+        "",
+        "## Full 38-Province Breakdown (Sorted by Fiscal Independence `PAD %`)",
+        "",
+        "| Code | Province | Realized Spend (IDR T) | Absorption (%) | Fiscal Independence (`PAD %`) | Capital (`Modal %`) | Personnel (`Pegawai %`) | Outliers | `civicmetric` Score |",
         "|---|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
 
@@ -121,18 +152,12 @@ def main() -> int:
     md_lines.extend(
         [
             "",
-            "## Key Structural Takeaways",
-            "",
-            "1. **Personnel vs. Capital Expenditure Imbalance:** Across several provinces, routine civil-service personnel spending (*Belanja Pegawai*) consumes 25–38% of total regional spending, exceeding productive capital infrastructure investment (*Belanja Modal*).",
-            "2. **Fiscal Transfer Dependency:** Outside major economic hubs (DKI Jakarta, West/Central/East Java), regional budgets remain heavily reliant on central government transfers (*TKDD*) rather than local own-source revenue (*PAD*).",
-            "3. **Goodhart's Law Guard Active:** High administrative absorption (>90%) is capped at `80.0` in `civicmetric.policy` unless paired with independent welfare outcome gains (e.g., BPS poverty/infrastructure improvements).",
-            "",
             "> **Source:** Official DJPK Kementerian Keuangan RI APBD Portal (`https://djpk.kemenkeu.go.id/portal/data/apbd`), Period 12, Fiscal Year 2024.",
         ]
     )
 
     OUT_MD.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
-    print(f"Wrote {OUT_MD} ({len(rows_summary)} provinces audited).")
+    print(f"Wrote {OUT_MD} and {OUT_JSON} ({len(rows_summary)} provinces, IDR {total_trillion:,.2f}T).")
     return 0
 
 

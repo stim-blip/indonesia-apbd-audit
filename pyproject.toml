@@ -5,11 +5,11 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "indonesia-apbd-audit"
 version = "0.1.0"
-description = "Reproducible open-data fiscal audit across 8 Indonesian provinces (DJPK Kemenkeu APBD 2024) powered by civicmetric."
+description = "Reproducible nationwide open-data fiscal audit across all 38 Indonesian provinces (DJPK Kemenkeu APBD 2024) powered by civicmetric."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
 authors = [{name = "CivicMetric Contributors"}]
 dependencies = [
-  "civicmetric>=0.2.1",
+  "civicmetric>=0.2.2",
 ]
